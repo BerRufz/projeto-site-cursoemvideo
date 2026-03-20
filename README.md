@@ -1,2 +1,2 @@
-# projeto-site-cursoemvideo
-Apenas um teste da aula do *Curso em Vídeo*
+# projeto-site
+Projeto de um site criado durante o curso de Git e GitHub
